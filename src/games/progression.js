@@ -1,13 +1,11 @@
+import getRandomNumber from "./utils.js";
+
 const MIN_LENGTH = 5;
 const MAX_LENGTH = 10;
 const MIN_START = 1;
 const MAX_START = 20;
 const MIN_STEP = 1;
 const MAX_STEP = 10;
-
-const getRandomNumber = (min, max) => {
-  return Math.floor(Math.random() * (max - min + 1)) + min;
-};
 
 const getProgression = (start, step, length) => {
   const progression = [];

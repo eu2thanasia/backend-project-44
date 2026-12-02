@@ -1,4 +1,11 @@
-const playGame = (game, name, roundsCount, readlineSync) => {
+import readlineSync from "readline-sync";
+import greeting from "./cli.js";
+
+const playGame = (game, roundsCount = 3) => {
+  const name = greeting();
+
+  console.log(game.rules);
+
   for (let i = 0; i < roundsCount; i += 1) {
     const [question, correctAnswer] = game.getQuestionAndAnswer();
 

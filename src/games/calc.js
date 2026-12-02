@@ -1,9 +1,7 @@
+import getRandomNumber from "./utils.js";
+
 const MIN_NUMBER = 1;
 const MAX_NUMBER = 100;
-
-const getRandomNumber = (min, max) => {
-  return Math.floor(Math.random() * (max - min + 1)) + min;
-};
 
 const getRandomOperator = () => {
   const operators = ["+", "-", "*"];
